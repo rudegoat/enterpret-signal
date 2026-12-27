@@ -1,0 +1,115 @@
+{
+  "_note": "Target accounts. Buyers are listed by job title only. pinned_topic_ids are public threads checked by hand; the engine fetches them again on every run and warns if a quote no longer appears.",
+  "accounts": [
+    {
+      "account": "n8n",
+      "domain": "n8n.io",
+      "forum_host": "community.n8n.io",
+      "stage": "Series C: $180M led by Accel, October 2025, $2.5B valuation (blog.n8n.io/series-c)",
+      "icp_fit": "Workflow and AI agent automation platform with a large public community forum (37k+ question topics), a close peer of Enterpret customer Zapier",
+      "sources": [
+        "https://community.n8n.io/c/questions/12/l/latest.json?order=created",
+        "https://community.n8n.io/c/feature-requests/5/l/latest.json?order=created"
+      ],
+      "pinned_topic_ids": [
+        340355,
+        337445
+      ],
+      "decision_maker": {
+        "title": "VP of Product and Design"
+      },
+      "pinned_quotes": {
+        "340355": "our n8n Cloud instance (Pro) reached its December execution limit because a workflow was polling every 5 minutes.",
+        "337445": "I tried with other options Trigger On in Test Mode such as Event Canceled, Event Ended, Event Updated, Event Started, and all of them work well except the Event Created."
+      }
+    },
+    {
+      "account": "Bubble",
+      "domain": "bubble.io",
+      "forum_host": "forum.bubble.io",
+      "stage": "Raised $100M led by Insight Partners in July 2021 (Reuters); stage label beyond that not verified",
+      "icp_fit": "No-code and AI app builder with an active public bug forum and a builder community shipping production apps",
+      "sources": [
+        "https://forum.bubble.io/c/bugs/8/l/latest.json?order=created",
+        "https://forum.bubble.io/c/idea/7/l/latest.json?order=created"
+      ],
+      "pinned_topic_ids": [
+        403715,
+        403599
+      ],
+      "decision_maker": {
+        "title": "VP of Customer Success"
+      },
+      "pinned_quotes": {
+        "403715": "since around 13 November, backend workflows on our live app have slowed sharply, with no changes on our side",
+        "403599": "when editing any field using inline editing mode, upon saving, the slug for that record gets deleted."
+      }
+    },
+    {
+      "account": "CrewAI",
+      "domain": "crewai.com",
+      "forum_host": "community.crewai.com",
+      "stage": "Series A led by Insight Partners, $18M total funding announced October 22, 2024 (Insight Partners press release)",
+      "icp_fit": "AI-native multi-agent platform with open-source plus enterprise plans, public community support forum with Studio and AMP issues",
+      "sources": [
+        "https://community.crewai.com/c/community-support/7/l/latest.json?order=created",
+        "https://community.crewai.com/latest.json?order=created"
+      ],
+      "pinned_topic_ids": [
+        8013,
+        8220
+      ],
+      "decision_maker": {
+        "title": "VP, Product"
+      },
+      "pinned_quotes": {
+        "8013": "The interface stayed at \"Running / Waiting for events to load...\" for approximately four minutes, so we stopped the run using the Stop button.",
+        "8220": "The login page ( https://login.crewai.com/ ) doesn't seem to have a sign-up option, and when I try to sign in with a new email or Google account, I get a \"This account does not exist\" error."
+      }
+    },
+    {
+      "account": "LiveKit",
+      "domain": "livekit.io",
+      "forum_host": "community.livekit.io",
+      "stage": "Series C: $100M led by Index Ventures, January 2026, $1B valuation (revenuememo.com funding history, Oct 4, 2026)",
+      "icp_fit": "Real-time voice AI agent infrastructure used by developers building production voice agents, public community forum with agents and telephony issues",
+      "sources": [
+        "https://community.livekit.io/c/agents/6/l/latest.json?order=created",
+        "https://community.livekit.io/c/telephony/11/l/latest.json?order=created"
+      ],
+      "pinned_topic_ids": [
+        2796,
+        2694
+      ],
+      "decision_maker": {
+        "title": "Head of Product"
+      },
+      "pinned_quotes": {
+        "2796": "On 2026-12-17 our production agent repeatedly failed to open LiveKit Inference STT sessions with xai/stt-2",
+        "2694": "In my logs from the last week the failure happens mostly on short one-word replies right after a long agent utterance (10-14 s), in roughly 1 of 3 calls."
+      }
+    },
+    {
+      "account": "LangChain",
+      "domain": "langchain.com",
+      "forum_host": "forum.langchain.com",
+      "stage": "Series B: $125M at $1.25B valuation, October 20, 2025 (langchain.com/blog/series-b); a later Series C is referenced in a November 16, 2026 LangChain blog post",
+      "icp_fit": "AI-native agent engineering platform (LangChain, LangGraph, LangSmith) with a public help forum full of tracing and workspace issues",
+      "sources": [
+        "https://forum.langchain.com/c/help/9/l/latest.json?order=created",
+        "https://forum.langchain.com/latest.json?order=created"
+      ],
+      "pinned_topic_ids": [
+        5136,
+        5448
+      ],
+      "decision_maker": {
+        "title": "Head of Product"
+      },
+      "pinned_quotes": {
+        "5136": "Since the switch, I can't find the traces from my Playground runs anywhere in the web app.",
+        "5448": "Everything else works fine, but traces don't render, and the UI seems to be trying to load something but it can't."
+      }
+    }
+  ]
+}

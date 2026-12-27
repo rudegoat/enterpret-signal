@@ -1,0 +1,4 @@
+cache/
+signals_output.json
+signals_output.csv
+__pycache__/
